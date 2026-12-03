@@ -5,6 +5,9 @@ on:
     tags:
       - 'v*.*.*' # Trigger on semantic version tags like v1.0.0
 
+permissions:
+  contents: write # creates the GitHub Release; repo default token is being set to read-only
+
 jobs:
   build:
     name: Build and Release Binaries
